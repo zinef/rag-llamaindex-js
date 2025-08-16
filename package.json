@@ -1,0 +1,17 @@
+{
+  "name": "local-rag-llamaindex",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "clean": "rimraf storage"
+  },
+  "dependencies": {
+    "llamaindex": "latest",
+    "@llamaindex/ollama": "latest",
+    "@llamaindex/readers": "latest"
+  },
+  "devDependencies": {
+    "rimraf": "latest"
+  }
+}
